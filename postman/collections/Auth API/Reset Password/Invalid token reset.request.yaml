@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{seenjoy_url}}/v1/auth/reset-password"
+url: "{{base_url}}/v1/auth/reset-password"
 method: POST
 body:
   type: json

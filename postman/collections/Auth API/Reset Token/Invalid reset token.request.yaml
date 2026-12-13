@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{seenjoy_url}}/v1/auth/reset-token/invalid123"
+url: "{{base_url}}/v1/auth/reset-token/invalid123"
 method: GET
 body:
   type: json

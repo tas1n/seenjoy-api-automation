@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{seenjoy_url}}/v1/courses/cmwgbwmif002401lpobnrrn2m"
+url: "{{base_url}}/v1/courses/cmwgbwmif002401lpobnrrn2m"
 method: PATCH
 body:
   type: json

@@ -7,3 +7,5 @@ variables:
   - key: json_web_token_0z89
     secret: true
     disabled: false
+auth:
+  type: bearer

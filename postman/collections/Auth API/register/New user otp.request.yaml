@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{seenjoy_url}}/v1/auth/register/otp"
+url: "{{base_url}}/v1/auth/register/otp"
 method: POST
 body:
   type: json

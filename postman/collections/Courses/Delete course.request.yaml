@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{seenjoy_url}}/v1/courses/{{courseId}}"
+url: "{{base_url}}/v1/courses/{{courseId}}"
 method: DELETE
 auth:
   type: bearer

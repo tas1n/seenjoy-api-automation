@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{seenjoy_url}}/v1/enrollments/export"
+url: "{{base_url}}/v1/enrollments/export"
 method: GET
 scripts:
   - type: afterResponse

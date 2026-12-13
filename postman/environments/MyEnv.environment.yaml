@@ -1,6 +1,6 @@
 name: MyEnv
 values:
-  - key: seenjoy_url
+  - key: base_url
     value: ''
   - key: access_token
     secret: true
@@ -18,12 +18,10 @@ values:
     value: ''
   - key: titleBn
     value: ''
-  - key: slug
-    value: ''
   - key: orderId
     value: ''
   - key: refresh_token
-    value: ''
+    secret: true
   - key: type
     value: ''
   - key: mentorId
@@ -34,7 +32,7 @@ values:
     value: ''
   - key: reviewId
     value: ''
-  - key: testimonialId
-    value: ''
   - key: user_storyId
+    value: ''
+  - key: slug
     value: ''

@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{seenjoy_url}}/v1/categories"
+url: "{{base_url}}/v1/categories"
 method: POST
 body:
   type: json

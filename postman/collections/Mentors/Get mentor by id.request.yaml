@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{seenjoy_url}}/v1/mentors/{{mentorId}}"
+url: "{{base_url}}/v1/mentors/{{mentorId}}"
 method: GET
 scripts:
   - type: afterResponse

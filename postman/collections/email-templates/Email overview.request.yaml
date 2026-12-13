@@ -1,5 +1,5 @@
 $kind: http-request
-url: "{{seenjoy_url}}/v1/email-templates/overview"
+url: "{{base_url}}/v1/email-templates/overview"
 method: GET
 scripts:
   - type: afterResponse
