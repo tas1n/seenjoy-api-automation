@@ -17,7 +17,7 @@ async function openCoursesPage(page) {
     await expect(page).toHaveURL(`${BASE_URL}/courses`);
 }
 
-test('CP_001 - Courses page should load successfully', async ({ page }) => {
+test('Courses page should load successfully', async ({ page }) => {
 
     await openCoursesPage(page);
     await expect(page.locator('body')).toBeVisible();
@@ -25,7 +25,7 @@ test('CP_001 - Courses page should load successfully', async ({ page }) => {
 });
 
 
-test('CP_002 - Course listing section should be visible', async ({ page }) => {
+test('Course listing section should be visible', async ({ page }) => {
 
     await openCoursesPage(page);
     const heading = page.locator('h1');
@@ -33,7 +33,7 @@ test('CP_002 - Course listing section should be visible', async ({ page }) => {
     await expect(heading).not.toBeEmpty();
 });
 
-test('CP_003 - Available courses should be displayed', async ({ page }) => {
+test('Available courses should be displayed', async ({ page }) => {
 
     await openCoursesPage(page);
     await expect( page.getByRole('link', { name: 'Fitness for All' })).toBeVisible();

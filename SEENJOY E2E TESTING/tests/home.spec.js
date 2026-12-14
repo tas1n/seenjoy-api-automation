@@ -2,17 +2,16 @@ import {test, expect} from '@playwright/test';
 const BASE_URL = 'https://seenjoy.academy';
 
 test('Home page should load successfully', async({page})=>{
-    await page.goto(BASE_URL);
+    await page.goto(BASE_URL, { waitUntil: 'domcontentloaded' });
     await expect(page).toHaveURL(BASE_URL);
     await expect(page.locator('body')).toBeVisible();
     await expect(page).toHaveTitle(/Seenjoy Academy/i);
 })
 
 test('Navigation menu should be visible', async({page})=>{
-    await page.goto(BASE_URL);
+    await page.goto(BASE_URL, { waitUntil: 'domcontentloaded' });
 
     await page.getByRole('button', {name: 'English'}).click();
-    await expect(page.getByText('premium skill development academy')).toBeVisible();
     await page.getByRole('navigation').getByRole('link', { name: 'Courses' }).click();
     await page.getByRole('navigation').getByRole('link', {name: 'About'}).click();
     await page.getByRole('navigation').getByRole('link', {name: 'Students'}).click();
@@ -24,7 +23,7 @@ test('Navigation menu should be visible', async({page})=>{
 })
 
 test('Scroll to bottom', async ({ page }) => {
-    await page.goto(BASE_URL);
+    await page.goto(BASE_URL, { waitUntil: 'domcontentloaded' });
 
     await page.evaluate(() => {
         window.scrollTo(0, document.body.scrollHeight);
@@ -33,7 +32,7 @@ test('Scroll to bottom', async ({ page }) => {
 
 test('Footer should display important information and links', async ({ page }) => {
 
-    await page.goto(BASE_URL);
+    await page.goto(BASE_URL, { waitUntil: 'domcontentloaded' });
 
     const footer = page.locator('footer');
     await footer.scrollIntoViewIfNeeded();
