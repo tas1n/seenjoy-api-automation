@@ -1,7 +1,0 @@
-$kind: http-request
-url: "{{base_url}}/v1/courses/{{courseId}}/email-templates/{{type}}"
-method: PUT
-body:
-  type: json
-  content: ""
-order: 5000
